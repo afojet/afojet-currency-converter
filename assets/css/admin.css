@@ -1,0 +1,16 @@
+.afojcc-wrap .afojcc-tab { margin-top: 16px; max-width: 1100px; }
+.afojcc-currencies td, .afojcc-currencies th, .afojcc-gateways td, .afojcc-gateways th { vertical-align: middle; }
+.afojcc-currencies .afojcc-code { max-width: 260px; }
+.afojcc-currencies .afojcc-live-rate { color: #50575e; white-space: nowrap; }
+.afojcc-remove { font-size: 20px; line-height: 1; color: #b32d2e; text-decoration: none; }
+.afojcc-provider { display: block; margin-bottom: 10px; }
+.afojcc-provider .description { display: block; margin-left: 24px; }
+.afojcc-rate-list { margin: 6px 0 10px; }
+.afojcc-center { text-align: center !important; }
+.afojcc-warn { background: #fcf0e3 !important; }
+.afojcc-badge { display: inline-block; width: 16px; height: 16px; border-radius: 50%; background: #dba617; color: #fff; font-size: 11px; font-weight: 700; line-height: 16px; text-align: center; cursor: help; }
+.afojcc-pro-box { max-width: 1100px; margin-top: 24px; padding: 16px 20px; border: 1px solid #c3c4c7; border-left: 4px solid #2271b1; background: #fff; }
+.afojcc-pro-box h2 { margin-top: 0; }
+.afojcc-pro-box ul { columns: 2; list-style: disc; padding-left: 20px; }
+@media (max-width: 782px) { .afojcc-pro-box ul { columns: 1; } }
+.afojcc-currencies input[name$="[manual_rate]"], .afojcc-currencies input[name$="[markup]"] { width: 90px; }
